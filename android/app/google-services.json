@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "714399526803",
+    "firebase_url": "https://healthmate-936f1-default-rtdb.firebaseio.com",
+    "project_id": "healthmate-936f1",
+    "storage_bucket": "healthmate-936f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714399526803:android:e40c52aa7e9913accfc266",
+        "android_client_info": {
+          "package_name": "com.example.patientmonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY6kSAK0JUK1dnYfD1XOcu8tt4Tp4mZr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
